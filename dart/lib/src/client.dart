@@ -49,8 +49,8 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/birthchart?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [date] (required) - The birth date (YYYY-MM-DD or MM-DD-YYYY), between 1700 and 2200
-/// * [time] (required) - The local birth time in 24-hour HH:mm format
+/// * [date] (required) - The birth date (YYYY-MM-DD or MM-DD-YYYY; DD/MM/YYYY when the day is over 12 and month names such as June 15, 1990 also work), between 1700 and 2200
+/// * [time] (required) - The local birth time: 24-hour HH:mm (09:05), H:mm (9:05), HH:mm:ss (seconds are ignored) or 12-hour (9:05 PM)
 /// * [lat] (required) - The latitude of the birthplace [min: -90, max: 90]
 /// * [lon] (required) - The longitude of the birthplace (east positive) [min: -180, max: 180]
 /// * [timezone] - An IANA timezone name (America/New_York) or a UTC offset (+05:30, -0400 or UTC+05:30). Looked up from the coordinates when omitted

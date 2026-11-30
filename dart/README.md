@@ -1,6 +1,6 @@
 # Birth Chart API - Dart/Flutter Client
 
-Birth Chart calculates a tropical natal chart from a birth date, time and location. It returns the sun, moon and rising signs, the ascendant and midheaven, and each planet's sign, degree and retrograde flag. Paid plans add the 12 house cusps, each planet's house, the major aspects and the element and modality balance.
+Birth Chart calculates a tropical natal chart from a birth date, time and location. It returns the sun, moon and rising signs, the ascendant and midheaven, and each planet's sign, degree and retrograde flag. Paid plans add the 12 house cusps, each planet's house, the major aspects and the element and modality balance. For entertainment purposes only.
 
 [![pub package](https://img.shields.io/pub/v/apiverve_birthchart.svg)](https://pub.dev/packages/apiverve_birthchart)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_birthchart: ^1.2.6
+  apiverve_birthchart: ^1.2.7
 ```
 
 Then run:
