@@ -6,7 +6,7 @@ info:
     location. It returns the sun, moon and rising signs, the ascendant and
     midheaven, and each planet's sign, degree and retrograde flag. Paid plans
     add the 12 house cusps, each planet's house, the major aspects and the
-    element and modality balance.
+    element and modality balance. For entertainment purposes only.
   termsOfService: https://apiverve.com/terms/
   contact:
     name: APIVerve Support
@@ -30,14 +30,19 @@ paths:
           schema:
             type: string
           required: true
-          description: The birth date (YYYY-MM-DD or MM-DD-YYYY), between 1700 and 2200
+          description: >-
+            The birth date (YYYY-MM-DD or MM-DD-YYYY; DD/MM/YYYY when the day is
+            over 12 and month names such as June 15, 1990 also work), between
+            1700 and 2200
           example: '1990-06-15'
         - name: time
           in: query
           schema:
             type: string
           required: true
-          description: The local birth time in 24-hour HH:mm format
+          description: >-
+            The local birth time: 24-hour HH:mm (09:05), H:mm (9:05), HH:mm:ss
+            (seconds are ignored) or 12-hour (9:05 PM)
           example: '14:30'
         - name: lat
           in: query

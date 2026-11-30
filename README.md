@@ -1,6 +1,6 @@
 # [Birth Chart API](https://apiverve.com/marketplace/birthchart?utm_source&#x3D;github&amp;utm_medium&#x3D;referral&amp;utm_content&#x3D;readme)
 
-Birth Chart calculates a tropical natal chart from a birth date, time and location. It returns the sun, moon and rising signs, the ascendant and midheaven, and each planet&#x27;s sign, degree and retrograde flag. Paid plans add the 12 house cusps, each planet&#x27;s house, the major aspects and the element and modality balance.
+Birth Chart calculates a tropical natal chart from a birth date, time and location. It returns the sun, moon and rising signs, the ascendant and midheaven, and each planet&#x27;s sign, degree and retrograde flag. Paid plans add the 12 house cusps, each planet&#x27;s house, the major aspects and the element and modality balance. For entertainment purposes only.
 
 The Birth Chart API provides a simple, reliable way to integrate birth chart functionality into your applications. Built for developers who need production-ready birth chart capabilities without the complexity of building from scratch.
 
