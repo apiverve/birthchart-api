@@ -11,13 +11,13 @@ namespace APIVerve.API.BirthChart
     public class BirthChartQueryOptions
     {
         /// <summary>
-        /// The birth date (YYYY-MM-DD or MM-DD-YYYY), between 1700 and 2200
+        /// The birth date (YYYY-MM-DD or MM-DD-YYYY; DD/MM/YYYY when the day is over 12 and month names such as June 15, 1990 also work), between 1700 and 2200
         /// </summary>
         [JsonProperty("date")]
         public string Date { get; set; }
 
         /// <summary>
-        /// The local birth time in 24-hour HH:mm format
+        /// The local birth time: 24-hour HH:mm (09:05), H:mm (9:05), HH:mm:ss (seconds are ignored) or 12-hour (9:05 PM)
         /// </summary>
         [JsonProperty("time")]
         public string Time { get; set; }
